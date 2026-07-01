@@ -1,0 +1,12 @@
+{
+  "name": "@ozer/web-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal static UI for booking-service — end-to-end form calling POST /v1/bookings.",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
